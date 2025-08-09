@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+  outline: 0;
+  
+}
+body{
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: center;    /* centraliza na horizontal */
+  align-items: center;        /* centraliza na vertical */
+   background: linear-gradient(135deg, #024b192c, #96b557, #01410530);
+}
+.container{
+  max-width: 900px;
+  margin: 20px auto;
+  background-color: rgba(29, 132, 41, 0.826);
+  padding: 53px;
+  border-radius: 30px;
+  
+}
+form input, form label, form button {
+  display: block;
+  width: 100%;
+  margin-bottom: 20px;
+}
+form input{
+  font-size: 20px;
+  height: 40px;
+  padding: 0 20;
+}
+
+
+form input:focus {
+  outline: 1px solid rgba(6, 7, 6, 0.7); /* exemplo com cor alaranjada e transparência */
+  outline-offset: 1px;
+}
+.peso{
+  font-size: 25px;
+   font-weight: bold;         /* Negrito */
+}
+.altura {
+  font-size: 25px;
+   font-weight: bold;         /* Negrito */
+}
+h1 {
+  font-size: 40px;
+  font-weight: bold;         /* Negrito */
+}
+
+.imagem img {
+   display: flex;
+  margin: 0 auto;  /* centraliza horizontalmente */
+  width: 750px;
+  height: auto;
+  border-radius: 40px;
+  margin-left: 50px
+ }
+ .button{
+  font-size: 40px;
+ }
+ button{
+  font-size: 30px;
+  border-radius: 5px;
+  color: rgb(3, 15, 6);
+  background-color: rgb(5, 176, 47);
+  cursor: pointer;
+ }
+ .resultado-caixa {
+  padding: 5px;
+  border: 2px solid #ff0000;
+  background-color: #e8f5e9;
+  border-radius: 2px;
+  margin-top: 5px;
+  box-shadow: 0 0 5px rgba(141, 11, 11, 0.1);  }
